@@ -1,0 +1,195 @@
+/* signup.css */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", sans-serif;
+   background: linear-gradient(#d6e0d6, #3b82f6);
+  }
+  
+  .signup-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .signup-card {
+    background-color: #ffffff;
+    padding: 2.5rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+  }
+  
+  .signup-logo {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin-bottom: 1rem;
+  }
+  
+  .signup-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1d4ed8;
+    margin-bottom: 0.5rem;
+  }
+  
+  .signup-subtitle {
+    font-size: 1rem;
+    color: #151616;
+    margin-bottom: 2rem;
+  }
+  
+  .signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .signup-input {
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    border: 1px solid #6d6b6b;
+    border-radius: 0.75rem;
+    outline: none;
+    transition: border 0.3s;
+  }
+  
+  .signup-input:focus {
+    border-color: #1d4ed8;
+  }
+  
+  .signup-button {
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    background-color: #1d4ed8;
+    color: white;
+    border: none;
+    border-radius: 0.75rem;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .signup-button:hover {
+    background-color: #1d4ed8;
+  }
+  
+  .signup-footer {
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: #0f0f0f;
+  }
+  
+  .signup-footer a {
+    color: #1d4ed8;
+    text-decoration: none;
+  }
+  
+  .signup-footer a:hover {
+    text-decoration: underline;
+  }
+
+  .google-button {
+    margin-top: 1rem;
+    background-color: #fff;
+    color: #444;
+    border: 1px solid #ddd;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+  
+  .google-button:hover {
+    background-color: #f0f0f0;
+  }
+  
+  .password-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #007bff;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.password-toggle:hover {
+  text-decoration: underline;
+}
+
+/* Error Message */
+.error-message {
+  color: red;
+  margin: 1rem 0;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.signup-error {
+  margin-top: 1rem;
+  color: #d32f2f;
+  font-size: 0.95rem;
+}
+
+.login-redirect-link {
+  color: #1d4ed8;
+  margin-left: 4px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.modal-button {
+  background-color: #1d4ed8;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  margin: 0.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.modal-close {
+  background-color: #e5e5e5;
+  color: #333;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  margin: 0.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+}

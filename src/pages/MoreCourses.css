@@ -1,0 +1,117 @@
+.more-courses {
+  background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+  position: relative;
+  min-height: 100vh;
+}
+
+.more-courses::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(63, 61, 143, 0.6);
+  z-index: 0;
+}
+
+.more-courses > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Header Section with Back Link */
+.courses-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 3rem;
+  width: 100%;
+}
+
+.courses-header h1 {
+  font-size: 2rem;
+  color: #000000;
+  margin: 0;
+}
+
+.courses-header .back-link {
+  text-decoration: none;
+  color: #000000;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.courses-header .back-link:hover {
+  text-decoration: underline;
+  color: #ffffff;
+}
+
+/* Grid layout for course cards */
+.more-courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.1rem;
+  margin-bottom: 4rem; 
+}
+
+/* Modern course card */
+.course-card-modern {
+  background-color: rgb(255, 255, 255);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  color: #1e3a8a;
+  text-decoration: none;
+}
+
+.course-card-modern:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.course-icon-modern {
+  font-size: 2rem;
+  color: #3498db;
+  margin-bottom: 0.3rem;
+}
+
+.course-name-modern {
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+  color: #34495e;
+}
+
+.course-description-modern {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.course-links-modern {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.course-link-button {
+  background: #3498db;
+  color: rgb(255, 251, 251);
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  transition: background 0.2s;
+}
+
+.course-link-button:hover {
+  background: #2980b9;
+}
